@@ -155,7 +155,7 @@ Drag & drop operations
 
 The Explorer tree supports drag & drop, and you can use it to relocate elements, add a style to a layer or edit the configuration of an element, among other tasks 
 
-		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/dragdrop.png)
+![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/dragdrop.png)
 
 Below you can find more information about the operations that can be performed this way.
 
@@ -167,7 +167,7 @@ Multiple elements can be selected and dragged, as long as they are of the same t
 
 You can also drag elements from outside of the GeoServer Explorer itself. For instance, you can open the QGIS browser, select some files with raster or vector data and drag and drop them into a GeoServer catalog element in the GeoServer Explorer. That will cause the data in those files to be imported into the corresponding database or catalog. Format conversion will be performed automatically if needed.
 
-		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/dragdrop_external.png)
+![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/dragdrop_external.png)
 
 If the dragged files are not opened in the current QGIS project, no style will be uploaded along with them when publishing to a GeoServer catalog.
 
