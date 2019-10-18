@@ -19,13 +19,13 @@ This is a detailed  list of actions available for each item under the *GeoServer
 
 	- *Publish layers to this catalog*. Shows the layers publishing dialog:
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/publish_layers.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/publish_layers.png)
 
 		Select the *Publish* check box for each layer that you want to publish from the ones currently in your QGIS project. Then select the workspace into which each layer has to be imported and the name of the layer in the GeoServer catalog. By default, the name of the layer in the QGIs project is used, but that name might not be a valid XML name, and in that case it will appear in read and you will have to enter a valid name.
 
 	- *Publish project to this catalog*. Publishes all the layers in the project. The publish operation is configured through the following dialog.
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/publish_project.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/publish_project.png)
 
 		All layers will be published to the selected workspace. 
 
