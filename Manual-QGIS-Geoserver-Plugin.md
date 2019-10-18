@@ -148,6 +148,4 @@ The following is a list of known limitations in SLD handling:
   * Importing a point layer with a SVG style from QGIS to Geoserver results in a WMS layer that respects such SVG symbol. The same is not supported for now if the layer is re-imported as WFS layer.
 
 
-(c) 2016 Boundless, http://boundlessgeo.com
-This code is licensed under the GPL 2.0 license.
 
