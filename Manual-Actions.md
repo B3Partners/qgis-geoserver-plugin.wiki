@@ -133,7 +133,7 @@ GeoWebCache
 
 		When a seeding operation is started, the description box corresponding to the GWC layer being seeded will show the current state of the operation. 
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/seed_status.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/seed_status.png)
 
 		Since this operations might be very long, depending on the selected zoom levels and the area covered by the layer, progress in this case is not shown using the normal progress bar and hourglass mouse pointer. 
 
