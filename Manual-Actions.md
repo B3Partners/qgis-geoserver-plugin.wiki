@@ -51,23 +51,23 @@ This is a detailed  list of actions available for each item under the *GeoServer
 
 	- *Add style to layer*. Adds a new style to the layer from the list of available ones in the catalog. The style is selected from the dialog shown below
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/add_style.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/add_style.png)
 
 		If the layer is under a layer group item, the available commands can be used to re--order layers in the group or remove them.
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/order_in_group.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/order_in_group.png)
 
 - GeoServer layer group item.
 
 	- *Edit...*. Layers in a group can be configured through the following dialog.
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/define_group.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/define_group.png)
 
 - GeoServer styles item
 
 	- *New style from QGIS layer*. Creates a new style in the GeoServer catalog, using the style of a QGIS layer. The QGIS layer to use and the name of the style to create in the GeoServer catalog are specified in the following dialog.
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/new_style.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/new_style.png)
 
 	- *Clean (remove unused styles)*. Removes all styles that are not being used by any layer.
 
@@ -87,7 +87,7 @@ This is a detailed  list of actions available for each item under the *GeoServer
 
 	- *Edit SLD...* option. By clicking on it you can directly edit the content of the corresponding SLD, using a dialog with an XML editor, such as the one shown below.
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/editsld.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/editsld.png)
 
 		Clicking on *OK* will update the corresponding SLD body in the catalog, with the current text of the editor. No validation is performed on the client side, but if the content of the editor is not a valid SLD, GeoServer will refuse to update it. The corresponding error message returned by GeoServer will be shown in the QGIS message bar.
 
@@ -110,7 +110,7 @@ GeoWebCache
 
 	- *New GWC layer...*. Adds a new GWC layer from an existing layer in the GeoServer catalog. The properties of the cached layer are defined in a dialog like the one shown below.
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/define_gwc.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/define_gwc.png)
 
 - GeoWebCache layer.
 
@@ -120,13 +120,13 @@ GeoWebCache
 
 	- *Seed...*. Launches a seeding operation for the cached layer. The operation is defined through the following dialog.
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/seed.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/seed.png)
 
 		The area to seed has to be entered in the box in the bottom part of the dialog, with a string of 4 comma-separated values (xmin, xmax, ymin, ymax). If no values are entered, the full extent of the layer to seed is used.
 
 		Another way of setting the seeding region is to click on the *Define on canvas* button on the right--hand side of the extent box. This will cause the dialog to temporarily this appear and show the QGIS canvas. Just click and drag on the canvas to define the desired seeding region, and the dialog will show up again, containing the coordinates of the region.
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/extent_drag.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/extent_drag.png)
 
 
 	- *Empty*. Deletes (truncates) all cached data for a given layer.
@@ -155,7 +155,7 @@ Drag & drop operations
 
 The Explorer tree supports drag & drop, and you can use it to relocate elements, add a style to a layer or edit the configuration of an element, among other tasks 
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/dragdrop.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/dragdrop.png)
 
 Below you can find more information about the operations that can be performed this way.
 
@@ -167,7 +167,7 @@ Multiple elements can be selected and dragged, as long as they are of the same t
 
 You can also drag elements from outside of the GeoServer Explorer itself. For instance, you can open the QGIS browser, select some files with raster or vector data and drag and drop them into a GeoServer catalog element in the GeoServer Explorer. That will cause the data in those files to be imported into the corresponding database or catalog. Format conversion will be performed automatically if needed.
 
-![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/dragdrop_external.png)
+		![image](https://github.com/B3Partners/qgis-geoserver-plugin/blob/master/docs/source/img/actions/dragdrop_external.png)
 
 If the dragged files are not opened in the current QGIS project, no style will be uploaded along with them when publishing to a GeoServer catalog.
 
