@@ -1,4 +1,4 @@
-This document describes the symbology elements from QGIS that are supported when publishing a QGIS layer to GeoServer using the OpenGeo Suite plugin. Layers with symbologies using these elements are guaranteed to have the same styling once published to GeoServer. Otherwise, differences must be found.
+This document describes the symbology elements from QGIS that are supported when publishing a QGIS layer to GeoServer using the QGIS Geoserver plugin. Layers with symbologies using these elements are guaranteed to have the same styling once published to GeoServer. Otherwise, differences must be found.
 
 General
 ========
@@ -18,11 +18,11 @@ Supported symbology types: Single Symbol, Categorized, Graduated
 
 Supported symbol layer types:
 
-	# Simple marker: All properties of markers are supported except Angle, Offset and Anchor point.
+- Simple marker: All properties of markers are supported except Angle, Offset and Anchor point.
 
-	All simple marker shapes are supported except pentagon
+- All simple marker shapes are supported except pentagon
 
-	# SVG markers.  All properties of SVG markers are supported except Angle, Offset and Anchor point.
+- SVG markers.  All properties of SVG markers are supported except Angle, Offset and Anchor point.
 
 Multi-layered symbols can be used, as long as the same SVG icon is not used with different properties in different symbol layers, as described in the General section.
 
@@ -35,9 +35,9 @@ Supported symbology types: Single Symbol, Categorized, Graduated
 
 Supported symbol layer types:
 
-	# Simple line: All properties of markers are supported except custom dash pattern
+- Simple line: All properties of markers are supported except custom dash pattern
 
-	# Marker line. Supported, but parameters are not used. Only marker definition itself is used.
+- Marker line. Supported, but parameters are not used. Only marker definition itself is used.
 
 Multi-layered symbols can be used, as long as the same SVG icon is not used with different properties in different symbol layers, as described in the General section.
 
@@ -49,11 +49,11 @@ Supported symbology types: Single Symbol, Categorized, Graduated
 
 Supported symbol layer types:
 
-	# Simple fill: All properties are supported
+- Simple fill: All properties are supported
 
-	# Line pattern fill: Only the Distance parameter is supported. The lines that define the pattern must be single-layered and the layer type must be "Simple line"
+- Line pattern fill: Only the Distance parameter is supported. The lines that define the pattern must be single-layered and the layer type must be "Simple line"
 
-	# SVGFill: All parameters are supported except Rotation
+- SVGFill: All parameters are supported except Rotation
 
 Multi-layered symbols can be used, as long as the same SVG icon is not used with different properties in different symbol layers, as described in the General section.
 
