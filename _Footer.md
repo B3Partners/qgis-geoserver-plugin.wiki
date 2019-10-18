@@ -1,1 +1,1 @@
-(c) 2016 Boundless, http://boundlessgeo.com. This code is licensed under the GPL 2.0 license.
+(c) 2016 Boundless, http://boundlessgeo.com. (c) 2019 B3Partners, https://www.b3partners.nl. This code is licensed under the GPL 2.0 license.
