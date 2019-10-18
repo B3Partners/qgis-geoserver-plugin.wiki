@@ -92,9 +92,12 @@ This is a detailed  list of actions available for each item under the *GeoServer
 		Clicking on *OK* will update the corresponding SLD body in the catalog, with the current text of the editor. No validation is performed on the client side, but if the content of the editor is not a valid SLD, GeoServer will refuse to update it. The corresponding error message returned by GeoServer will be shown in the QGIS message bar.
 
 		If the style is under a layer item, the following additional options are available.
-			- *Set as default style*. Sets the style as the default style for the layer.
-			- *Add style to layer*. A style can be selected in the dialog that will be shown, and it will be added as an additional style for the layer.
-			- *Remove style from layer*. Removes a style from the list of alternatives styles of the layer. Not enabled for the default style of the layer. 		
+
+		- *Set as default style*. Sets the style as the default style for the layer.
+
+		- *Add style to layer*. A style can be selected in the dialog that will be shown, and it will be added as an additional style for the layer.
+
+		- *Remove style from layer*. Removes a style from the list of alternatives styles of the layer. Not enabled for the default style of the layer. 		
 
 - Settings item. The *Settings* item contains no children. Instead, when you click on it, it will display all configurable parameters in the description panel. You can edit them there and then press the *Save* button to upload changes to the corresponding catalog and update it.
 
